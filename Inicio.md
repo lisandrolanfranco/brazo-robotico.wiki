@@ -2,6 +2,7 @@ Bienvenido a la wiki de brazo-robotico!
 
 # Descripción
 ![GUI](http://eltallerdelfondo.com.ar/brazo_robotico/applet/v013/wiki_gui.png)
+![Circuito electrónico](http://eltallerdelfondo.com.ar/wp-content/uploads/2012/05/cableado_bb.png)
 
 ***
 
