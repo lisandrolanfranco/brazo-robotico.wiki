@@ -6,5 +6,7 @@ Bienvenido a la wiki de brazo-robotico!
 ***
 
 Desarrollo y construcción de un brazo robótico con herramientas libres con fines educativos.
+
 Puede ir siguiendo el avance del proyecto en [Blog personal](http://eltallerdelfondo.com.ar/category/documentacion/robotica/).
+
 Puede contribuir a este proyecto sumando ideas, comentarios o desarrollando software, sientase libre de utilizar y mejorar el código y el diseño de este proyecto.
