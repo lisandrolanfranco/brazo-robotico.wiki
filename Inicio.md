@@ -1,13 +1,15 @@
 Bienvenido a la wiki de brazo-robotico!
 
 # Descripción
-![GUI](http://eltallerdelfondo.com.ar/brazo_robotico/applet/v013/wiki_gui.png)
-![Circuito electrónico](http://eltallerdelfondo.com.ar/wp-content/uploads/2012/05/cableado_bb.png)
+
+![Foto](http://lisandrolanfranco.com/wp-content/uploads/2014/03/brazo-robot.jpg?w=800)
 
 ***
 
 Desarrollo y construcción de un brazo robótico con herramientas libres con fines educativos.
 
-Puede ir siguiendo el avance del proyecto en [Blog personal](http://eltallerdelfondo.com.ar/category/documentacion/robotica/).
+Puede ir siguiendo el avance del proyecto en [Blog personal](http://lisandrolanfranco.com/).
+
+![Base](http://lisandrolanfranco.com/wp-content/uploads/2014/04/brazo-robot.jpg?w=800)
 
 Puede contribuir a este proyecto sumando ideas, comentarios o desarrollando software, sientase libre de utilizar y mejorar el código y el diseño de este proyecto.
